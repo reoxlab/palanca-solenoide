@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+codex-run.log
+graphify-out/.graphify*
+graphify-out/cache/
+graphify-out/manifest.json
+graphify-out/graph.html
