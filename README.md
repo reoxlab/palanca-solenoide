@@ -31,7 +31,7 @@ OPENBLAS_NUM_THREADS=1 python3 -m pytest tests/ -q
 
 ## Créditos y música
 
-Simulado con Python para Reox Lab. Se tomó como referencia conceptual el reel de Piston In Motion (@pistoninmotion), identificado como DfORmvZP4AZ.
+Simulado con Python para Reox Lab. Se tomó como referencia conceptual, identificado como DfORmvZP4AZ.
 
 La música de fondo de 45,0 s (estéreo a 48 kHz con fundidos de entrada y salida) se sintetiza íntegramente en [`render.py`](render.py) mediante osciladores senoidales propios sin material de terceros y se dedica al dominio público bajo [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
 

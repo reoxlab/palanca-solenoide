@@ -1,8 +1,6 @@
----
 title: Palanca y solenoide
 aliases: [Palanca-solenoide]
 tags: [reox-lab, simulacion, electromecanica]
----
 
 # Palanca y solenoide (v1.1.0)
 

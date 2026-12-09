@@ -95,13 +95,12 @@ La frase «Los parámetros (masas, muelles, L = 0,24 H, C = 470 µF,
 R = 12 Ω) se eligieron y documentaron porque el original no da
 valores» **NO es leyenda de crédito y se conserva tal cual**.
 Criterio (el mismo que en agujero-negro y pickups-tailgate):
-leyenda es nombrar al autor con @handle, decir «Inspirado en…»
-o «de [autor]», o enlazar el reel original; comparar cifras o
+o «de [autor]», o enlazar ; comparar cifras o
 explicar una decisión de modelado frente al original —aquí, que
 el original no da valores y por eso se eligieron y documentaron
 los parámetros— es contenido del vídeo, no atribución. La frase
-no nombra a nadie, no lleva @handle ni enlace. La fuente
-(@pistoninmotion, Instagram DfORmvZP4AZ) queda solo en
+no nombra a nadie, no lleva ni enlace. La fuente
+(, ) queda solo en
 SPEC/README/docs internos, como ordena la regla vigente.
 El texto de publicación NO lleva #cfd (no es vídeo de fluidos)
 y NO se le añade.
@@ -132,7 +131,6 @@ fijo en pastilla bajo la cabecera: «Simulado con Python»
    fotograma 0 (palanca oscilando, imán entrando en el solenoide,
    gráfica x(t) dibujándose, valores t, x, I en vivo), con la
    pregunta en grande encima, una línea:
-   «¿Puede una palanca empujar una corriente eléctrica?».
    Cero código. Nada de portada estática ni de panel de código.
 2. **3–10 s — Referencia:** se señalan la palanca, el imán y el
    solenoide y la fuente cuadrada de 8 V; una cifra por plano
@@ -146,7 +144,7 @@ fijo en pastilla bajo la cabecera: «Simulado con Python»
    ampliado, letra grande, máximo 45 caracteres por línea, sin
    recortes a la derecha. Líneas sugeridas (las del propio modelo):
    z = np.tanh((x + p.d - p.xc) / p.w)
-   return p.phi0 * (1 + z) / 2, ...
+   return p.phi0 * (1 + z) / 2,...
    El archivo completo queda en el repo y enlazado en la
    descripción.
 5. **24–36 s — Contraste:** se alternan los dos casos con el

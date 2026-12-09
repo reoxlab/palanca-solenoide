@@ -1,9 +1,9 @@
-# Graph Report - palanca-solenoide  (2026-12-09)
+# Graph Report - palanca-solenoide (2026-12-09)
 
 ## Corpus Check
 - 8 files · ~11,357 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 4 file(s) not represented in the graph (top: (none) 1, .log 1, .out 1)
+- Unclassified: 4 file(s) not represented in the graph (top: (none) 1,.log 1,.out 1)
 
 ## Summary
 - 167 nodes · 362 edges · 10 communities (9 shown, 1 thin omitted)
@@ -13,7 +13,7 @@
 ## Graph Freshness
 - Built from commit: `a3ca3636`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
-- Run `graphify update .` after code changes (no API cost).
+- Run `graphify update.` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - palanca.py
@@ -40,15 +40,15 @@
 10. `preparar_contexto()` - 10 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Física y números medidos (NO cambian, NO re-medir)` --references--> `fuente()`  [INFERRED]
+- `Física y números medidos (NO cambian, NO re-medir)` --references--> `fuente()` [INFERRED]
   SPEC.md → palanca.py
-- `Física y números medidos (NO cambian, NO re-medir)` --references--> `medir()`  [INFERRED]
+- `Física y números medidos (NO cambian, NO re-medir)` --references--> `medir()` [INFERRED]
   SPEC.md → palanca.py
-- `Física y números medidos (NO cambian, NO re-medir)` --references--> `flujo()`  [INFERRED]
+- `Física y números medidos (NO cambian, NO re-medir)` --references--> `flujo()` [INFERRED]
   SPEC.md → palanca.py
-- `test_circuito()` --calls--> `flujo()`  [EXTRACTED]
+- `test_circuito()` --calls--> `flujo()` [EXTRACTED]
   tests/test_palanca.py → palanca.py
-- `test_flujo()` --calls--> `flujo()`  [EXTRACTED]
+- `test_flujo()` --calls--> `flujo()` [EXTRACTED]
   tests/test_palanca.py → palanca.py
 
 ## Import Cycles
