@@ -49,3 +49,5 @@ Se obtiene un residuo máximo de 6,92 × 10⁻⁸ V en el circuito y de 8,94 × 
 | Residuo máximo acumulado | 5,7503 × 10⁻¹² J | Muestreo de toda la integración |
 
 La carrera va aproximadamente de −8,094 a +7,005 cm. La gráfica usa el tiempo simulado, de 0 a 15 s. El dibujo proyecta los recorridos verticales para dejar espacio a las conexiones y mantiene la misma escala horizontal para los puntos móviles.
+
+En la versión v1.1.0 el núcleo numérico de [`palanca.py`](../palanca.py) y todas las mediciones anteriores permanecen sin cambios; los detalles de la verificación audiovisual se recogen en [verificacion.md](verificacion.md).

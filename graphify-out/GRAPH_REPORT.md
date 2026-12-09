@@ -1,102 +1,112 @@
-# Graph Report - palanca-solenoide  (2026-12-06)
+# Graph Report - palanca-solenoide  (2026-12-09)
 
 ## Corpus Check
-- 7 files · ~5,085 words
+- 8 files · ~11,357 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 2 file(s) not represented in the graph (top: (none) 1, .ini 1)
+- Unclassified: 4 file(s) not represented in the graph (top: (none) 1, .log 1, .out 1)
 
 ## Summary
-- 106 nodes · 209 edges · 15 communities (8 shown, 7 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 2 edges (avg confidence: 0.85)
+- 167 nodes · 362 edges · 10 communities (9 shown, 1 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 9 edges (avg confidence: 0.93)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `a3ca3636`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - palanca.py
-- modelo.md
+- verificacion.md
 - render.py
 - test_palanca.py
-- rotulo
-- mecanismo
-- numpy
-- renderizar
-- SPEC — palanca-solenoide v1.0.0 (Reox Lab)
-- fuente
-- simular
-- test_docstrings
+- linea
+- fotograma
+- SPEC — palanca-solenoide v1.1.0 (RE-RENDER)
+- preparar_contexto
 - indicadores
-- Modelo
 - musica
 
 ## God Nodes (most connected - your core abstractions)
-1. `renderizar()` - 14 edges
-2. `mecanismo()` - 11 edges
-3. `Modelo` - 11 edges
-4. `indicadores()` - 10 edges
-5. `fuente()` - 10 edges
-6. `rotulo()` - 9 edges
-7. `energias()` - 9 edges
-8. `medir()` - 9 edges
-9. `simular()` - 9 edges
-10. `linea()` - 7 edges
+1. `fotograma()` - 17 edges
+2. `mecanismo()` - 16 edges
+3. `indicadores()` - 16 edges
+4. `rotulo()` - 13 edges
+5. `fuente()` - 12 edges
+6. `Modelo` - 11 edges
+7. `medir()` - 11 edges
+8. `_escena_nucleo()` - 11 edges
+9. `simular()` - 10 edges
+10. `preparar_contexto()` - 10 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `test_balance()` --calls--> `Modelo`  [EXTRACTED]
+- `Física y números medidos (NO cambian, NO re-medir)` --references--> `fuente()`  [INFERRED]
+  SPEC.md → palanca.py
+- `Física y números medidos (NO cambian, NO re-medir)` --references--> `medir()`  [INFERRED]
+  SPEC.md → palanca.py
+- `Física y números medidos (NO cambian, NO re-medir)` --references--> `flujo()`  [INFERRED]
+  SPEC.md → palanca.py
+- `test_circuito()` --calls--> `flujo()`  [EXTRACTED]
   tests/test_palanca.py → palanca.py
-- `test_circuito()` --calls--> `Modelo`  [EXTRACTED]
-  tests/test_palanca.py → palanca.py
-- `test_flujo()` --calls--> `Modelo`  [EXTRACTED]
-  tests/test_palanca.py → palanca.py
-- `test_fuente()` --calls--> `Modelo`  [EXTRACTED]
-  tests/test_palanca.py → palanca.py
-- `test_tope()` --calls--> `Modelo`  [EXTRACTED]
+- `test_flujo()` --calls--> `flujo()`  [EXTRACTED]
   tests/test_palanca.py → palanca.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (15 total, 7 thin omitted)
+## Communities (10 total, 1 thin omitted)
 
 ### Community 0 - "palanca.py"
-Cohesion: 0.19
-Nodes (4): energias(), geometria(), medir(), pico_negativo()
+Cohesion: 0.16
+Nodes (7): derivada(), flujo(), geometria(), pico_negativo(), simular(), tope(), Física y números medidos (NO cambian, NO re-medir)
 
-### Community 1 - "modelo.md"
-Cohesion: 0.22
-Nodes (7): Balance y mediciones, Modelo de la palanca con solenoide, Parámetros y estado inicial, Palanca y solenoide, Créditos, Palanca y solenoide · Reox Lab, Reproducir
+### Community 1 - "verificacion.md"
+Cohesion: 0.18
+Nodes (10): Balance y mediciones, Modelo de la palanca con solenoide, Parámetros y estado inicial, Palanca y solenoide (v1.1.0), 1. Magnitudes físicas medidas (sin cambios respecto a v1.0.0), 2. Verificación audiovisual y de marca (§2.3), Verificación · palanca-solenoide v1.1.0, Créditos y música (+2 more)
+
+### Community 2 - "render.py"
+Cohesion: 0.10
+Nodes (7): ancho_texto(), capa_cabecera(), letra(), lineas_nucleo(), logo_v2(), _ruta_montserrat(), _segmentar_texto()
 
 ### Community 3 - "test_palanca.py"
+Cohesion: 0.10
+Nodes (15): energias(), fuente(), medir(), Modelo, test_balance(), test_circuito(), test_contraste_y_veredicto_simulacion_visible(), test_docstrings() (+7 more)
+
+### Community 5 - "linea"
 Cohesion: 0.25
-Nodes (3): tope(), test_tope(), test_video()
+Nodes (4): dibujar_onda_v6(), linea(), muelle(), punteada()
 
-### Community 4 - "rotulo"
-Cohesion: 0.27
-Nodes (5): cabecera(), codigo(), panel(), rotulo(), veredicto()
+### Community 7 - "fotograma"
+Cohesion: 0.24
+Nodes (5): fotograma(), frame_tarjeta(), renderizar(), test_nucleo_tecnico_codigo_real(), test_tarjeta_final_solo_ultimos_3s()
 
-### Community 5 - "mecanismo"
-Cohesion: 0.32
-Nodes (4): linea(), mecanismo(), muelle(), punteada()
-
-### Community 6 - "numpy"
-Cohesion: 0.31
-Nodes (4): derivada(), flujo(), test_circuito(), test_flujo()
-
-### Community 8 - "SPEC — palanca-solenoide v1.0.0 (Reox Lab)"
+### Community 8 - "SPEC — palanca-solenoide v1.1.0 (RE-RENDER)"
 Cohesion: 0.29
-Nodes (6): Entregables, Física, Origen, SPEC — palanca-solenoide v1.0.0 (Reox Lab), Tests (pytest, todos en verde), Vídeo (45 s, 9:16, 1080×1920, 30 fps, h264 + AAC)
+Nodes (6): Decisión sobre la frase del texto de publicación (revisión pedida), Entrega, Esqueleto maestro (45,0 s exactos, 1080×1920, 30 fps, audio AAC), Música, Por qué se re-renderiza (triaje de la v1.0.0, fotogramas leídos 2026-12-09), SPEC — palanca-solenoide v1.1.0 (RE-RENDER)
 
-### Community 9 - "fuente"
-Cohesion: 0.33
-Nodes (3): fuente(), test_balance(), test_fuente()
+### Community 10 - "preparar_contexto"
+Cohesion: 0.18
+Nodes (5): _modelo_polaridad_invertida(), _muestrear_tramos(), preparar_contexto(), contexto_render(), trayectoria()
+
+### Community 12 - "indicadores"
+Cohesion: 0.13
+Nodes (15): _encabezado_escena(), _escena_cambio(), _escena_contraste(), _escena_gancho(), _escena_nucleo(), _escena_referencia(), _escena_veredicto(), flecha() (+7 more)
 
 ## Knowledge Gaps
-- **7 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Modelo` connect `Modelo` to `palanca.py`, `render.py`, `test_palanca.py`, `numpy`, `renderizar`, `fuente`?**
-  _High betweenness centrality (0.052) - this node is a cross-community bridge._
-- **Why does `renderizar()` connect `renderizar` to `palanca.py`, `render.py`, `rotulo`, `mecanismo`, `numpy`, `simular`, `indicadores`, `Modelo`, `musica`?**
-  _High betweenness centrality (0.046) - this node is a cross-community bridge._
-- **Why does `simular()` connect `simular` to `palanca.py`, `render.py`, `test_palanca.py`, `numpy`, `renderizar`, `fuente`?**
-  _High betweenness centrality (0.044) - this node is a cross-community bridge._
+- **Why does `Física y números medidos (NO cambian, NO re-medir)` connect `palanca.py` to `SPEC — palanca-solenoide v1.1.0 (RE-RENDER)`, `test_palanca.py`?**
+  _High betweenness centrality (0.083) - this node is a cross-community bridge._
+- **Should `render.py` be split into smaller, more focused modules?**
+  _Cohesion score 0.09971509971509972 - nodes in this community are weakly interconnected._
+- **Why does `SPEC — palanca-solenoide v1.1.0 (RE-RENDER)` connect `SPEC — palanca-solenoide v1.1.0 (RE-RENDER)` to `palanca.py`?**
+  _High betweenness centrality (0.071) - this node is a cross-community bridge._
+- **Should `test_palanca.py` be split into smaller, more focused modules?**
+  _Cohesion score 0.10476190476190476 - nodes in this community are weakly interconnected._
+- **Why does `fotograma()` connect `fotograma` to `render.py`, `test_palanca.py`, `indicadores`?**
+  _High betweenness centrality (0.047) - this node is a cross-community bridge._
+- **Should `indicadores` be split into smaller, more focused modules?**
+  _Cohesion score 0.13118279569892474 - nodes in this community are weakly interconnected._
